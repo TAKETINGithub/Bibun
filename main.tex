@@ -1,0 +1,81 @@
+\documentclass{jlreq}
+
+\usepackage{mathtools,amssymb}
+
+\begin{document}
+
+\title{高校数学 微分公式まとめ}
+\author{}
+\date{}
+\maketitle
+
+\section{\(x^n\) の微分}
+数IIで習う最も基本的な公式です。定数 \(c\) の微分が \(0\) になることも重要です。
+
+\[
+(x^n)' = nx^{n-1}
+\]
+\[
+(c)' = 0 \quad (\text{ただし } c \text{ は定数})
+\]
+
+\section{積・商の微分}
+関数の掛け算と割り算の形になっているときの微分です。
+
+\subsection*{積の微分}
+「微分・そのまま」 \(+\) 「そのまま・微分」の形になります。
+\[
+\{f(x)g(x)\}' = f'(x)g(x) + f(x)g'(x)
+\]
+
+\subsection*{商の微分}
+分母の2乗を忘れずに。分子は引き算の順序（上微分引く下微分）に注意しましょう。
+\[
+\left\{ \frac{f(x)}{g(x)} \right\}' = \frac{f'(x)g(x) - f(x)g'(x)}{\{g(x)\}^2}
+\]
+特に分子が \(1\) の場合は次のようになります。
+\[
+\left\{ \frac{1}{g(x)} \right\}' = -\frac{g'(x)}{\{g(x)\}^2}
+\]
+
+\section{合成関数の微分}
+関数の中にさらに関数が入っている形です。「中身の微分」を掛けるのを忘れないようにしましょう。
+
+\[
+\{f(g(x))\}' = f'(g(x)) \cdot g'(x)
+\]
+
+\section{三角関数の微分}
+数IIIの範囲です。サインとコサインは符号の変化に気をつけます。
+
+\[
+(\sin x)' = \cos x
+\]
+\[
+(\cos x)' = -\sin x
+\]
+\[
+(\tan x)' = \frac{1}{\cos^2 x}
+\]
+
+\section{対数関数の微分}
+自然対数（底が \(e\)）の場合と、一般的な底 \(a\) の場合です。
+
+\[
+(\log x)' = \frac{1}{x}
+\]
+\[
+(\log_a x)' = \frac{1}{x \log a} \quad (a > 0, a \neq 1)
+\]
+
+\section{指数関数の微分}
+ネイピア数 \(e\) を底とする場合は形が変わりません。
+
+\[
+(e^x)' = e^x
+\]
+\[
+(a^x)' = a^x \log a \quad (a > 0, a \neq 1)
+\]
+
+\end{document}
